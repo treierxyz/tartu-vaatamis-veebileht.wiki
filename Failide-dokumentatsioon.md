@@ -1,4 +1,31 @@
-Kõikidel lehtedel kasutatavad pildid on eraldi "img" kaustas, kust lehtede HTML'id need otse nime järgi välja otsivad. Scripti tartu-header.js ja selle sisese tartu-header.css kaudu, kasutades HTML snippetit tartu-header.html ja värvide faili colors.css, tekitatakse igale lehele ühtne stiliseeritud päis. On ka lehtedeülene CSS style.css, mis tegeleb flexboxiga lehtede sisu õige küljendamisega.
+Kõikidel lehtedel kasutatavad pildid on eraldi "img" kaustas, kust lehtede HTML'id need otse nime järgi välja otsivad. Scripti tartu-custom-elements.js kaudu, kasutades HTML snippeteid ja CSS faile, tekitatakse igale lehele ühtne stiliseeritud päis ja jalus. On ka lehtedeülene CSS style.css, mis tegeleb lehtede sisu õige küljendamise ja stiilimisega.
 
-Lisaks on igal lehel kolmest oma HTML fail(index.html, päev.html ja õhtu.html) ja CSS fail (index.css, päev.css ja õhtu.css). HTML-failides kutsutakse välja vajalikud CSS-failid ja script tartu-header.js. 
-
+## Failipuu
+```
+.
+├── colors.css - sisaldab värvide muutujaid mille abil on lihtsam muuta värve tagantjärele
+├── img - kaust, mis sisaldab lehtedel kasutatud pilte
+│   ├── ahhaa.png
+│   ├── Atso_logo.jpg
+│   ├── AURA.jpg
+│   ├── Barlova.jpg
+│   ├── escape_uus.jpg
+│   ├── genn.jpg
+│   ├── Kivi_baar.jpg
+│   ├── pealeht_1.png
+│   ├── pealeht_2.png
+│   ├── Tartu.jpg
+│   ├── tartuseikluspark.jpg
+│   └── Tartu_vapp_color.svg - favicon (Allikas: https://cvi.tartu.ee/logo-vapp-ja-lipp/)
+├── index.html - koduleht
+├── päev.html - päeva leht
+├── README.md - lühike kirjeldus projektist
+├── style.css - peamine CSS stiilileht
+├── tartu-custom-elements.js - defineerib kohandatud elemendid
+├── tartu-footer.css - jaluse CSS stiilileht
+├── tartu-footer.html - jaluse markup
+├── tartu-header.css - päise CSS stiilileht
+├── tartu-header.html - päise markup
+├── õhtu.css - eraldi CSS õhtu lehe tumeda stiili jaoks
+└── õhtu.html - õhtu leht
+```
