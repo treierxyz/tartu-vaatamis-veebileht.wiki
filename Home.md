@@ -1,1 +1,2 @@
-Welcome to the tartu-vaatamis-veebileht wiki!
+# Tere tulemast "Project Tartu" wiki pealehele!
+See wiki pakub infot projekti eesmärgi, tiimi tööjaotuse ning failipuu kohta.
